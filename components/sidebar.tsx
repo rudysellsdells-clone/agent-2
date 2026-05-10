@@ -8,11 +8,12 @@ import { Badge } from "@/components/ui/badge"
 import { useContent } from "@/lib/content-context"
 
 const navItems = [
-  { href: "/dashboard",   label: "Dashboard",       icon: LayoutDashboard },
-  { href: "/queue",       label: "Content Queue",    icon: ListTodo,  badge: true },
-  { href: "/generate",    label: "Generate Content", icon: Sparkles },
-  { href: "/calendar",    label: "Calendar",         icon: Calendar },
-  { href: "/connections", label: "Connections",      icon: Plug },
+  { href: "/dashboard",   label: "Dashboard",        icon: LayoutDashboard },
+  { href: "/campaigns",   label: "Campaigns",         icon: Zap },
+  { href: "/queue",       label: "Content Queue",     icon: ListTodo, badge: true },
+  { href: "/generate",    label: "Generate Content",  icon: Sparkles },
+  { href: "/calendar",    label: "Calendar",          icon: Calendar },
+  { href: "/connections", label: "Connections",       icon: Plug },
 ]
 
 export function Sidebar() {

@@ -1,0 +1,10 @@
+import dynamic from 'next/dynamic'
+
+const ClientPage = dynamic(
+  () => import('./page-client'),
+  { ssr: false, loading: () => null }
+)
+
+export default function Page() {
+  return <ClientPage />
+}
